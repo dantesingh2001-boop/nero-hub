@@ -2,6 +2,8 @@
 
 Built from the best base (the lynxx hub) and rebranded. No owner lock and no admin rank — every user gets all features.
 
+Owner: **modhi_paglu** (`badmash2330`)
+
 ## Loader
 
 ```lua
@@ -12,7 +14,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/dantesingh2001-boop/n
 
 * Reanimation (Zen reanim module, saved animations, keybinds)
 * Weld system and Bang system (target pick, re-lock after respawn)
-* Anti VC (V1, V2, V3 real mic mute)
+* Anti VC (V4 jamun bypass default · V1, V2, V3 old)
 * Emotes and animation packs
 * Void barrier
 * Loud presets (v3.1, v3.3, v3.5, v4.5, v5.0)
